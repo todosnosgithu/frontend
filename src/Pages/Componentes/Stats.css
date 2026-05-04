@@ -1,0 +1,62 @@
+
+/* SECTION */
+.stats-section {
+  padding: 100px 20px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+/* CONTAINER */
+.stats-container {
+  max-width: 1200px;
+  margin: auto ;
+}
+
+/* GRID */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+@media (min-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+}
+
+/* ITEM */
+.stat-item {
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .stat-item {
+    text-align: left;
+  }
+}
+
+/* VALUE */
+.stat-value {
+  text-align: center;
+  font-size: 36px;
+  font-weight: bold;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+@media (min-width: 768px) {
+  .stat-value {
+    font-size: 48px;
+  }
+}
+
+/* LABEL */
+.stat-label {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--muted);
+  text-align:center;
+}

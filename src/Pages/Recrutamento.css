@@ -1,0 +1,159 @@
+
+
+/* CONTAINER */
+.recrutamento {
+  position: relative;
+}
+
+/* SECTION */
+.recruit-section {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* DESKTOP */
+@media (min-width: 1024px) {
+  .recruit-section {
+    flex-direction: row;
+  }
+}
+
+/* LEFT */
+.recruit-left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding: 80px 20px;
+}
+
+@media (min-width: 1024px) {
+  .recruit-left {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    padding: 0 60px;
+  }
+}
+
+.recruit-title {
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1;
+  margin: 20px 0;
+}
+
+.recruit-title span {
+  color: var(--muted);
+}
+
+.recruit-text {
+  max-width: 400px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* BUTTON */
+.recruit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--primary);
+  color: white;
+  padding: 14px 28px;
+  text-decoration: none;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: 0.3s;
+}
+
+.recruit-btn:hover {
+  background: #1f2937;
+}
+
+/* RIGHT */
+.recruit-right {
+  flex: 1;
+  background: var(--secondary);
+}
+
+/* IMAGE */
+.recruit-image {
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.recruit-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* BENEFITS */
+.recruit-benefits {
+  padding: 60px 20px;
+}
+
+.recruit-benefits h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.recruit-benefits span {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.benefits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.benefit-item {
+  display: flex;
+  gap: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.benefit-number {
+  font-size: 12px;
+  color: var(--primary);
+}
+
+.benefit-text {
+  font-size: 14px;
+  color: var(--text);
+}
+
+/* JOURNEY */
+.recruit-journey {
+  padding: 60px 20px;
+  border-top: 1px solid var(--border);
+}
+
+.recruit-journey h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.recruit-journey span {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.recruit-image img {
+  transition: transform 0.6s;
+}
+
+.recruit-image:hover img {
+  transform: scale(1.05);
+}
+
+.recruit-btn:hover {
+  transform: translateY(-2px);
+}

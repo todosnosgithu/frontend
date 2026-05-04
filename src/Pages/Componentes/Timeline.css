@@ -1,0 +1,64 @@
+
+
+/* CONTAINER */
+.timeline {
+  position: relative;
+}
+
+/* LINHA VERTICAL */
+.timeline-line {
+  position: absolute;
+  left: 16px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--border);
+}
+
+/* LISTA */
+.timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+/* ITEM */
+.timeline-item {
+  position: relative;
+  padding-left: 56px;
+}
+
+/* DOT */
+.timeline-dot {
+  position: absolute;
+  left: 12px;
+  top: 6px;
+  width: 8px;
+  height: 8px;
+  background: var(--primary);
+  border-radius: 50%;
+}
+
+/* YEAR */
+.timeline-year {
+  font-size: 12px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+/* TITLE */
+.timeline-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 6px;
+  margin-bottom: 6px;
+}
+
+/* DESC */
+.timeline-desc {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.7;
+  max-width: 520px;
+}

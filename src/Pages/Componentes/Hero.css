@@ -1,0 +1,153 @@
+
+
+/* SECTION */
+.cta-section {
+    padding: 80px 20px;
+    background: var(--background);
+    position: relative;
+    height: auto;
+
+}
+
+/* Divider */
+.cta-divider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--secondary);
+}
+
+/* Container */
+.cta-container {
+    max-width: 1200px;
+
+}
+
+
+.cta-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    align-items: center;
+    height: auto;
+}
+
+@media (min-width: 1024px) {
+    .cta-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 90px;
+        justify-self: center;
+    }
+}
+
+@media (max-width: 960px) {
+    
+    .cta-icon-box{
+        text-align: center;
+        justify-content: center;
+        align-self: center;
+    }
+    .cta-text{
+        text-align: center;
+    }
+}
+
+.cta-left {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.cta-icon-box {
+    padding: 0 20px;
+    border: 1px solid rgba(245, 158, 11, 0.3);
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    color: var(--secondary);
+}
+
+.cta-icon-box p {
+    padding: 0 10px;
+    margin-top: 15px;
+}
+
+.cta-icon {
+    width: 20px;
+    height: 20px;
+    color: var(--secondary);
+}
+
+.cta-label {
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--secondary);
+}
+
+/* RIGHT */
+.cta-title {
+    font-family: serif;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: var(--text-dark);
+    margin-bottom: 20px;
+}
+
+@media (min-width: 1024px) {
+    .cta-title {
+        font-size: 48px;
+    }
+
+    .cta-label {
+        text-align: left;
+    }
+}
+
+.cta-highlight {
+    color: var(--secondary);
+    font-style: italic;
+}
+
+
+.cta-text {
+    font-size: 16px;
+    color: var(--muted);
+    font-weight: 300;
+    line-height: 1.7;
+    max-width: 500px;
+    margin-bottom: 40px;
+}
+
+/* BUTTON */
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 16px;
+    background: var(--primary);
+    color: white;
+    font-size: 14px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 16px 30px;
+    text-decoration: none;
+    transition: 0.4s;
+}
+
+.cta-button:hover {
+    background: var(--secondary);
+}
+
+/* Arrow animation */
+.cta-arrow {
+    width: 16px;
+    height: 16px;
+    transition: transform 0.3s;
+}
+
+.cta-button:hover .cta-arrow {
+    transform: translateX(5px);
+}

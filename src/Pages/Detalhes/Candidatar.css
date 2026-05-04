@@ -1,0 +1,105 @@
+.cand-container {
+  font-family: "Inter", sans-serif;
+  background: #f1f5f9;
+  min-height: 100vh;
+}
+
+.about-hero {
+  text-align: center;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  margin-bottom: 40px;
+  width: 100%;
+}
+
+.about-hero h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.about-hero p {
+  margin-top: 10px;
+  color: #cbd5f5;
+}
+
+.form-cont {
+  padding-bottom: 30px;
+}
+
+.cand-form {
+  display: grid;
+  gap: 1rem;
+  max-width: 500px;
+  margin: auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.09);
+}
+
+.cand-form input,
+.cand-form select,
+.cand-form textarea {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.cand-form input:focus,
+.cand-form select:focus,
+.cand-form textarea:focus {
+  border-color: #0f172a;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(15, 23, 42, 0.1);
+}
+
+.cand-form textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+.cand-form button {
+  padding: 14px;
+  background: #0f172a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cand-form button:hover {
+  background: #1e293b;
+  transform: translateY(-2px);
+}
+
+.area-cand {
+  display: grid;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 0;
+}
+.area-det {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.area-cand legend {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.area-cand .area-det label {
+  font-size: 12px;
+  display: grid;
+  align-items: center;
+  gap: 6px;
+  padding: 0 20px;
+}
