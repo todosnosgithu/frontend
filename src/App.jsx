@@ -1,6 +1,12 @@
-import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+  useLocation,
+} from "react-router-dom";
 import Home from "./Pages/Home";
 import Serviços from "./Pages/Serviços";
+import ServicoDetalhes from "./Pages/ServicoDetalhes";
 import Candidatar from "./Pages/Detalhes/Candidatar";
 import Sobre from "./Pages/Sobre";
 import Contacto from "./Pages/Contacto";
@@ -16,8 +22,7 @@ function Layout() {
   const location = useLocation();
 
   const hideNavbar =
-    location.pathname === "/login" ||
-    location.pathname === "/registro";
+    location.pathname === "/login" || location.pathname === "/registro";
 
   return (
     <>
@@ -26,6 +31,7 @@ function Layout() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/servicos" element={<Serviços />} />
+        <Route path="/servico/:id" element={<ServicoDetalhes />} />{" "}
         <Route path="/sobre" element={<Sobre />} />
         <Route path="/contacto" element={<Contacto />} />
         <Route path="/recrutamento" element={<Recrutamento />} />
@@ -34,8 +40,7 @@ function Layout() {
         <Route path="/registro" element={<Registro />} />
         <Route path="/candidatar" element={<Candidatar />} />
       </Routes>
-      
-      <Footer />
+      {!hideNavbar && <Footer />}
     </>
   );
 }

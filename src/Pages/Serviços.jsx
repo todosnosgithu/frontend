@@ -62,24 +62,25 @@ function Servicos() {
       <main className="servicos">
         <h3>Áreas de Actuação</h3>
 
-        <div className="servicos-lista">
-          {[
-            { title: "Direito do Trabalho", desc: "Defesa de trabalhadores e empresas." },
-            { title: "Direito Civil", desc: "Resolução de conflitos e contratos." },
-            { title: "Direito Penal", desc: "Assistência jurídica especializada." },
-            { title: "Direito Empresarial", desc: "Consultoria para empresas." },
-            { title: "Direito de Família", desc: "Divórcios, guarda e heranças." },
-            { title: "Direito Imobiliário", desc: "Compra, venda e regularização." },
-            { title: "Direito Comercial", desc: "Assessoria integral, constituição ao crescimento sustentável." },
-            { title: "Direito Internacional", desc: "Operações transfronteiriças e comércio global." },
-          ].map((item, i) => (
-            <div className="servico-card" key={i}>
-              <h4>{item.title}</h4>
-              <p>{item.desc}</p>
-              <Link className="servico-link">Saiba mais →</Link>
-            </div>
-          ))}
-        </div>
+<div className="servicos-lista">
+  {[
+    { id: "trabalho", title: "Direito do Trabalho", desc: "Defesa de trabalhadores e empresas." },
+    { id: "civil", title: "Direito Civil", desc: "Resolução de conflitos e contratos." },
+    { id: "penal", title: "Direito Penal", desc: "Assistência jurídica especializada." },
+    { id: "empresarial", title: "Direito Empresarial", desc: "Consultoria para empresas." },
+    { id: "familia", title: "Direito de Família", desc: "Divórcios, guarda e heranças." },
+    { id: "imobiliario", title: "Direito Imobiliário", desc: "Compra, venda e regularização." },
+    { id: "comercial", title: "Direito Comercial", desc: "Assessoria integral, constituição ao crescimento sustentável." },
+    { id: "internacional", title: "Direito Internacional", desc: "Operações transfronteiriças e comércio global." },
+  ].map((item, i) => (
+    <div className="servico-card" key={i}>
+      <h4>{item.title}</h4>
+      <p>{item.desc}</p>
+      <Link to={`/servico/${item.id}`} className="servico-link">Saiba mais →</Link>
+    </div>
+  ))}
+</div>
+
       </main>
       <section className="testemunho">
 

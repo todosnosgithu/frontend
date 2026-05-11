@@ -36,7 +36,7 @@ function useAnimarAoScroll(seletor = ".animar") {
 function Home() {
   useAnimarAoScroll();
   
-  return (
+   return (
     <div className="conta">
       {/* HEADER PRINCIPAL */}
       <HeroSection/>

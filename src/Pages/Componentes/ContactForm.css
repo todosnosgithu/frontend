@@ -1,78 +1,108 @@
 
-
 /* FORM */
 .contact-form {
   display: flex;
   flex-direction: column;
-  gap: 40px;
+  gap: 25px;
+  width: 100%;
 }
 
-
+/* GROUP */
 .form-group {
   display: flex;
   flex-direction: column;
 }
 
-
+/* LABEL */
 .form-group label {
-  font-size: 12px;
-  letter-spacing: 2px;
+  font-size: 11px;
+  letter-spacing: 1.5px;
   text-transform: uppercase;
   color: var(--primary);
-  margin-bottom: 10px;
+  margin-bottom: 6px;
 }
 
-
+/* INPUTS */
 .form-group input,
 .form-group textarea {
   background: transparent;
   border: none;
   border-bottom: 1px solid var(--border);
-  padding-bottom: 10px;
-  font-size: 16px;
+  padding: 10px 0;
+  font-size: clamp(14px, 2vw, 16px);
   outline: none;
   transition: 0.3s;
+  width: 100%;
 }
 
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* FOCUS */
 .form-group input:focus,
 .form-group textarea:focus {
   border-color: var(--primary);
 }
 
-
+/* ROW */
 .form-row {
   display: grid;
-  gap: 30px;
+  gap: 20px;
+  grid-template-columns: 1fr;
 }
 
-@media (min-width: 768px) {
+/* Tablet */
+@media (min-width: 600px) {
   .form-row {
     grid-template-columns: 1fr 1fr;
   }
 }
 
+/* Desktop */
+@media (min-width: 992px) {
+  .contact-form {
+    gap: 30px;
+  }
+
+  .form-row {
+    gap: 30px;
+  }
+}
 
 /* BUTTON */
 .submit-btn {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   background: var(--primary);
   color: white;
-  padding: 16px;
+  padding: 14px;
   border: none;
   text-transform: uppercase;
-  font-size: 14px;
+  font-size: clamp(12px, 2vw, 14px);
   letter-spacing: 1px;
   cursor: pointer;
   transition: 0.3s;
+  width: 100%;
+  max-width: 100%;
+}
+
+/* Tablet botão mais compacto */
+@media (min-width: 600px) {
+  .submit-btn {
+    width: fit-content;
+    padding: 14px 24px;
+  }
 }
 
 .submit-btn:hover {
   background: #1f2937;
 }
 
+/* URGENT */
 .urgent-btn {
   background: var(--urgent);
 }
@@ -89,5 +119,21 @@
 @keyframes spin {
   to {
     transform: rotate(360deg);
+  }
+}
+
+/* EXTRA SMALL DEVICES */
+@media (max-width: 400px) {
+  .form-group label {
+    font-size: 10px;
+  }
+
+  .submit-btn {
+    padding: 12px;
+    font-size: 11px;
+  }
+
+  .form-group textarea {
+    min-height: 80px;
   }
 }
