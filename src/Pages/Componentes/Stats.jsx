@@ -1,18 +1,21 @@
+// src/Componentes/Stats.jsx - Versão atualizada
 import { motion } from "framer-motion";
+import { useSiteData } from "../context/SiteDataContext";
 import "./Stats.css";
 
-const stats = [
-  { value: "+10", label: "Anos de Experiência" },
-  { value: "+100", label: "Casos Resolvidos" },
-  { value: "90%", label: "Taxa de Sucesso" },
-  { value: "+10", label: "Advogados Especializados" },
-];
-
 export default function StatsSection() {
+  const { siteData } = useSiteData();
+  
+  const stats = siteData.home?.stats || [
+    { value: "+15", label: "Anos de Experiência" },
+    { value: "+100", label: "Casos Resolvidos" },
+    { value: "90%", label: "Taxa de Sucesso" },
+    { value: "+10", label: "Advogados Especializados" },
+  ];
+
   return (
     <section className="stats-section">
       <div className="stats-container">
-
         <div className="stats-grid">
           {stats.map((stat, i) => (
             <motion.div
@@ -28,7 +31,6 @@ export default function StatsSection() {
             </motion.div>
           ))}
         </div>
-
       </div>
     </section>
   );

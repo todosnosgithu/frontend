@@ -1,5 +1,4 @@
 
-
 /* CONTAINER */
 .recrutamento {
   position: relative;
@@ -157,3 +156,24 @@
 .recruit-btn:hover {
   transform: translateY(-2px);
 }
+
+.recruit-vagas{
+  padding: 0 20px;
+  background: var(--text-light);
+  box-shadow: var(--shadow);
+}
+.recruit-vagas h2{
+  color: white;
+  font-weight: 800;
+  text-align: center;
+  padding: 20px;
+}
+.recruit-vagas h2 span{
+  color: rgb(0, 255, 0);
+  font-weight: 800;
+}
+
+.vaga-card h3{
+  font-weight: 700;
+}
+.vaga-card 

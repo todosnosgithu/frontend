@@ -1,20 +1,30 @@
 .servico-detalhe {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 40px 20px;
-  font-family: Arial, sans-serif;
+  width: 100%;
+  padding: 4rem 5rem;
   line-height: 1.6;
+  background: rgba(5, 5, 5, 0.103);
 }
-
+.servico-detalhes{
+  justify-content: center;
+  justify-self: center;
+  padding: 3rem;
+  max-width: 900px;
+  height: auto;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  border-radius: 20px;
+  background: white;
+}
 .servico-detalhe h2 {
   font-size: 32px;
   color: var(--primary);
   margin-bottom: 20px;
+  font-weight: 700;
+  text-align: center;
 }
 
 .servico-detalhe p {
   margin-bottom: 20px;
-  color: var(--text);
+  color: var(--primary);
 }
 
 .servico-detalhe ul {

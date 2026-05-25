@@ -8,7 +8,7 @@
   --text-light: #64748b;
   --white: #ffffff;
   --border: #e2e8f0;
-  --shadow: rgba(0, 0, 0, 0.08);
+  --shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
   --transition: all 0.3s ease-in-out;
     --bg: #0f172a;
   --text: rgba(255, 255, 255, 0.8);
